@@ -1,0 +1,65 @@
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Product Box */
+.product {
+    background-color: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 15px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+/* Product Image */
+.product img {
+    width: 70%;
+    height: 130px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/* Product Name */
+.product h3 {
+    font-size: 16px;
+    color: black;
+    margin: 8px 0;
+}
+
+/* Product Description */
+.product p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* Product Price */
+.product h4 {
+    color: green;
+}
+
+/* Add to Cart Button */
+.product button {
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
